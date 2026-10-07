@@ -1,0 +1,15 @@
+# Terminal skin
+theme:
+  banner_border: "#305144"
+  banner_title: "#D9E9DC"
+  banner_accent: "#C7A025"
+  banner_dim: "#1C312A"
+  banner_text: "#F2F9F2"
+  ui_accent: "#CFA82D"
+  ui_label: "#DEEEE1"
+  prompt: "#FCFFFC"
+  input_rule: "#37584B"
+  response_border: "#CBA429"
+  status_bar_bg: "#06100C"
+  session_label: "#D2AB30"
+  session_border: "#21362F"

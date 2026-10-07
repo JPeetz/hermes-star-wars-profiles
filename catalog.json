@@ -1,0 +1,215 @@
+{
+  "franchise": "Star Wars",
+  "profiles": [
+    {
+      "slug": "luke-skywalker",
+      "name": "Luke Skywalker",
+      "series": "Jedi"
+    },
+    {
+      "slug": "obi-wan-kenobi",
+      "name": "Obi-Wan Kenobi",
+      "series": "Jedi"
+    },
+    {
+      "slug": "yoda",
+      "name": "Yoda",
+      "series": "Jedi"
+    },
+    {
+      "slug": "mace-windu",
+      "name": "Mace Windu",
+      "series": "Jedi"
+    },
+    {
+      "slug": "qui-gon-jinn",
+      "name": "Qui-Gon Jinn",
+      "series": "Jedi"
+    },
+    {
+      "slug": "anakin-skywalker",
+      "name": "Anakin Skywalker",
+      "series": "Jedi"
+    },
+    {
+      "slug": "ahsoka-tano",
+      "name": "Ahsoka Tano",
+      "series": "Jedi"
+    },
+    {
+      "slug": "rey",
+      "name": "Rey",
+      "series": "Jedi"
+    },
+    {
+      "slug": "sabine-wren",
+      "name": "Sabine Wren",
+      "series": "Jedi"
+    },
+    {
+      "slug": "leia-organa",
+      "name": "Leia Organa",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "han-solo",
+      "name": "Han Solo",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "chewbacca",
+      "name": "Chewbacca",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "lando-calrissian",
+      "name": "Lando Calrissian",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "r2-d2",
+      "name": "R2-D2",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "c-3po",
+      "name": "C-3PO",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "finn",
+      "name": "Finn",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "poe-dameron",
+      "name": "Poe Dameron",
+      "series": "Rebellion"
+    },
+    {
+      "slug": "din-djarin",
+      "name": "Din Djarin",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "boba-fett",
+      "name": "Boba Fett",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "bo-katan",
+      "name": "Bo-Katan Kryze",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "jango-fett",
+      "name": "Jango Fett",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "cad-bane",
+      "name": "Cad Bane",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "cara-dune",
+      "name": "Cara Dune",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "hondo-ohnaka",
+      "name": "Hondo Ohnaka",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "darth-vader-the-red-team",
+      "name": "Darth Vader",
+      "series": "Sith"
+    },
+    {
+      "slug": "emperor-palpatine-the-red-team",
+      "name": "Emperor Palpatine",
+      "series": "Sith"
+    },
+    {
+      "slug": "darth-maul-the-red-team",
+      "name": "Darth Maul",
+      "series": "Sith"
+    },
+    {
+      "slug": "count-dooku-the-red-team",
+      "name": "Count Dooku",
+      "series": "Sith"
+    },
+    {
+      "slug": "kylo-ren-the-red-team",
+      "name": "Kylo Ren",
+      "series": "Sith"
+    },
+    {
+      "slug": "sith-lord-revan-the-red-team",
+      "name": "Sith Lord Revan",
+      "series": "Sith"
+    },
+    {
+      "slug": "captain-rex",
+      "name": "Captain Rex",
+      "series": "CloneWars"
+    },
+    {
+      "slug": "commander-cody",
+      "name": "Commander Cody",
+      "series": "CloneWars"
+    },
+    {
+      "slug": "asajj-ventress-the-red-team",
+      "name": "Asajj Ventress",
+      "series": "CloneWars"
+    },
+    {
+      "slug": "hera-syndulla",
+      "name": "Hera Syndulla",
+      "series": "CloneWars"
+    },
+    {
+      "slug": "kanan-jarrus",
+      "name": "Kanan Jarrus",
+      "series": "CloneWars"
+    },
+    {
+      "slug": "ezra-bridger",
+      "name": "Ezra Bridger",
+      "series": "CloneWars"
+    },
+    {
+      "slug": "padme-amidala",
+      "name": "Padm\u00e9 Amidala",
+      "series": "Alliance"
+    },
+    {
+      "slug": "cassian-andor",
+      "name": "Cassian Andor",
+      "series": "Alliance"
+    },
+    {
+      "slug": "bb-8",
+      "name": "BB-8",
+      "series": "Alliance"
+    },
+    {
+      "slug": "grogu",
+      "name": "Grogu",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "crosshair-the-red-team",
+      "name": "Crosshair",
+      "series": "OuterRim"
+    },
+    {
+      "slug": "grand-admiral-thrawn-the-red-team",
+      "name": "Grand Admiral Thrawn",
+      "series": "Sith"
+    }
+  ]
+}
